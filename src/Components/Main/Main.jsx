@@ -83,8 +83,8 @@ const Main = () => {
             </div>
           </div>
           <p className="bottom-info">
-            Gemini may display inaccurate info, including about people, so
-            double-check its responses. your privacy and Gemini Apps
+            QuantumChat may display inaccurate info, including about people, so
+            double-check its responses. your privacy and QuantumCHat Apps
           </p>
         </div>
       </div>
